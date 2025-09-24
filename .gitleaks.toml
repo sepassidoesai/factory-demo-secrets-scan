@@ -1,0 +1,9 @@
+# Gitleaks configuration
+title = "Gitleaks Config"
+
+# Extend the default rules
+[extend]
+  useDefault = true
+
+# Additional custom rules can be added here if needed
+# For now, using the comprehensive default ruleset
